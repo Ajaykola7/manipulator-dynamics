@@ -1,0 +1,43 @@
+{
+ "Joint PD": {
+  "first_second_mm": 76.82957792097682,
+  "after_5_s_mm": 104.84830689910181,
+  "share_saturated": 0.0,
+  "peak_joint_speed": 3.2785214443044173
+ },
+ "Joint PD + gravity": {
+  "first_second_mm": 45.29217202537278,
+  "after_5_s_mm": 64.80860483187578,
+  "share_saturated": 0.0,
+  "peak_joint_speed": 3.105132244753563
+ },
+ "Computed torque, payload unknown": {
+  "first_second_mm": 23.909633366445817,
+  "after_5_s_mm": 32.78415183580821,
+  "share_saturated": 0.0,
+  "peak_joint_speed": 2.953115872392497
+ },
+ "Adaptive, payload unknown": {
+  "first_second_mm": 7.518273377561608,
+  "after_5_s_mm": 2.2072210393041134,
+  "share_saturated": 7.142857142857143e-06,
+  "peak_joint_speed": 2.2584413006396122,
+  "learned_mass": [
+   3.211721968544178,
+   3.4432365079897127,
+   3.355856714739571,
+   3.3694506254587813,
+   3.962391128679935,
+   3.1987548815298266,
+   2.9339326166519952,
+   2.989216381252748
+  ],
+  "true_mass": 3.0
+ },
+ "Computed torque, payload known": {
+  "first_second_mm": 0.07867429110561033,
+  "after_5_s_mm": 0.09216061611886416,
+  "share_saturated": 0.0,
+  "peak_joint_speed": 2.2674579634549694
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "combinations": 62,
+ "parameters": 91,
+ "seeds": 20,
+ "table": {
+  "1.0": {
+   "Rough guess": {
+    "torque_error": 0.17123287852677588,
+    "bad_mass_matrix": 0.0,
+    "tool_error_mm": 4.8910792408018775
+   },
+   "Least squares": {
+    "torque_error": 2.9016818272527987,
+    "bad_mass_matrix": 1.0,
+    "tool_error_mm": 981.1511078657421
+   },
+   "Least squares pulled to the guess": {
+    "torque_error": 0.13946059419118711,
+    "bad_mass_matrix": 0.049850000000000005,
+    "tool_error_mm": 3.7797284778411213
+   },
+   "Physically possible": {
+    "torque_error": 0.10493201069733277,
+    "bad_mass_matrix": 0.0,
+    "tool_error_mm": 2.1414421400471033
+   }
+  },
+  "2.0": {
+   "Rough guess": {
+    "torque_error": 0.17123287852677588,
+    "bad_mass_matrix": 0.0,
+    "tool_error_mm": null
+   },
+   "Least squares": {
+    "torque_error": 0.5685977126466307,
+    "bad_mass_matrix": 0.99635,
+    "tool_error_mm": null
+   },
+   "Least squares pulled to the guess": {
+    "torque_error": 0.09864236262204594,
+    "bad_mass_matrix": 0.0,
+    "tool_error_mm": null
+   },
+   "Physically possible": {
+    "torque_error": 0.0752489175111356,
+    "bad_mass_matrix": 0.0,
+    "tool_error_mm": null
+   }
+  },
+  "5.0": {
+   "Rough guess": {
+    "torque_error": 0.17123287852677588,
+    "bad_mass_matrix": 0.0,
+    "tool_error_mm": 4.8910792408018775
+   },
+   "Least squares": {
+    "torque_error": 0.10044111857597073,
+    "bad_mass_matrix": 0.015000000000000003,
+    "tool_error_mm": 1.5150122914798811
+   },
+   "Least squares pulled to the guess": {
+    "torque_error": 0.06061056901972166,
+    "bad_mass_matrix": 0.0,
+    "tool_error_mm": 0.7335090868745859
+   },
+   "Physically possible": {
+    "torque_error": 0.04282027477763317,
+    "bad_mass_matrix": 0.0,
+    "tool_error_mm": 0.6911664442825112
+   }
+  },
+  "10.0": {
+   "Rough guess": {
+    "torque_error": 0.17123287852677588,
+    "bad_mass_matrix": 0.0,
+    "tool_error_mm": null
+   },
+   "Least squares": {
+    "torque_error": 0.04931955684158603,
+    "bad_mass_matrix": 0.0,
+    "tool_error_mm": null
+   },
+   "Least squares pulled to the guess": {
+    "torque_error": 0.034917243621227036,
+    "bad_mass_matrix": 0.0,
+    "tool_error_mm": null
+   },
+   "Physically possible": {
+    "torque_error": 0.02998003945867344,
+    "bad_mass_matrix": 0.0,
+    "tool_error_mm": null
+   }
+  },
+  "20.0": {
+   "Rough guess": {
+    "torque_error": 0.17123287852677588,
+    "bad_mass_matrix": 0.0,
+    "tool_error_mm": 4.8910792408018775
+   },
+   "Least squares": {
+    "torque_error": 0.03687990521164857,
+    "bad_mass_matrix": 0.00095,
+    "tool_error_mm": 0.77493209860655
+   },
+   "Least squares pulled to the guess": {
+    "torque_error": 0.02951524653960122,
+    "bad_mass_matrix": 0.0,
+    "tool_error_mm": 0.4290231278208252
+   },
+   "Physically possible": {
+    "torque_error": 0.023479654195478993,
+    "bad_mass_matrix": 0.0,
+    "tool_error_mm": 0.3846448481544263
+   }
+  }
+ }
+}
