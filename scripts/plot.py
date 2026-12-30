@@ -57,7 +57,7 @@ def main():
     fits.legend(fontsize=8)
     figure.tight_layout()
     (ROOT / "docs").mkdir(exist_ok=True)
-    figure.savefig(ROOT / "docs/overview.png", dpi=125, bbox_inches="tight")
+    figure.savefig(ROOT / "docs/overview.png", dpi=125, bbox_inches="tight", metadata={"Software": None})
     print("wrote docs/overview.png")
 
 
